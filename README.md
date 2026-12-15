@@ -150,9 +150,7 @@ If you're in an environment with limited internet access, you can download packa
 
 ## Database Setup
 
-The application expects a MongoDB database named 'AAC' with a collection named 'animals'. The database should be accessible with the following credentials:
-- Username: MyUserAdmin
-- Password: trinidad1
+The application expects a MongoDB database named 'AAC' with a collection named 'animals'. The database should be accessible with credentials you set
 
 ## Running the Application
 
