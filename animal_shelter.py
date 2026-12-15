@@ -7,7 +7,7 @@ class AnimalShelter(object):
     def __init__(self,username,password):
         # Initializing the MongoClient. This helps to 
         # access the MongoDB databases and collections. 
-        self.client = MongoClient('mongodb://%s:%s@localhost:54319' % (username, password))
+        self.client = MongoClient("mongodb://127.0.0.1:27017/")
         self.database = self.client['AAC']
 
 # Complete this create method to implement the C in CRUD.
